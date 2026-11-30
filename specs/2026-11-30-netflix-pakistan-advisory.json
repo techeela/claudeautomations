@@ -1,0 +1,35 @@
+{
+  "topic": "netflix-pakistan-advisory",
+  "layout": "timeline",
+  "theme": "light",
+  "kicker": "INDIA OTT  ·  REGULATION",
+  "headline": [
+    "Netflix's Pakistani show",
+    "meets an Indian advisory"
+  ],
+  "events": [
+    {
+      "when": "8 May 2025",
+      "text": "MIB advises OTTs to drop Pakistan-origin content"
+    },
+    {
+      "when": "June 2025",
+      "text": "Netflix tells MIB no Pakistani-origin titles in India"
+    },
+    {
+      "when": "24 Nov 2026",
+      "text": "Trailer out for Netflix's first Pakistani series"
+    },
+    {
+      "when": "26-27 Nov 2026",
+      "text": "Ministry asks Netflix to follow the May 2025 advisory",
+      "accent": true
+    },
+    {
+      "when": "4 Dec 2026",
+      "text": "Scheduled premiere. India availability not confirmed"
+    }
+  ],
+  "note": "An advisory under the IT Rules 2021, not an Act",
+  "source": "IBW, THR India, Open Magazine (Nov 2026)"
+}
