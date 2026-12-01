@@ -1,0 +1,24 @@
+{
+ "topic": "drm-audit-nbda-ibdf",
+ "layout": "split",
+ "theme": "ocean",
+ "kicker": "TV NEWS · REGULATION",
+ "tag": "TRAI DRAFT:",
+ "headline": [
+  "Broadcasters want",
+  "*tighter TV audits*"
+ ],
+ "left": {
+  "tag": "TRAI draft",
+  "value": "20%",
+  "label": "monthly audit sample and 100 viewing cards in TRAI's 9 Oct draft"
+ },
+ "right": {
+  "tag": "NBDA & IBDF",
+  "value": "35%",
+  "label": "minimum sample, with at least 500 cards, sought by NBDA and IBDF",
+  "accent": true
+ },
+ "delta": "+15 points",
+ "source": "MediaNews4U (27 Nov 2026), TRAI (9 Oct 2026)"
+}
