@@ -1,0 +1,42 @@
+{
+  "topic": "ott-window-two-clocks",
+  "layout": "stats",
+  "theme": "light",
+  "kicker": "INDIAN CINEMA  ·  OTT WINDOWS  ·  DEC 2026",
+  "headline": [
+    "One industry,",
+    "two streaming clocks"
+  ],
+  "heroes": [
+    {
+      "value": "56 days",
+      "label": "Hindi films at PVR INOX, Cinepolis before OTT (reported)",
+      "bar": 1.0,
+      "accent": false
+    },
+    {
+      "value": "28 days",
+      "label": "Scene: theatres 6 Nov, Netflix 4 Dec (reported)",
+      "bar": 0.5,
+      "accent": true
+    }
+  ],
+  "tiles": [
+    {
+      "big": "₹85 cr+",
+      "line1": "Netflix rights",
+      "line2": "for Scene, reported"
+    },
+    {
+      "big": "5",
+      "line1": "languages",
+      "line2": "on Netflix"
+    },
+    {
+      "big": "Apr 2026",
+      "line1": "South producers",
+      "line2": "push back on 8 weeks"
+    }
+  ],
+  "source": "Sacnilk, NTV English, The Week, THR India, The Hans India, 2025–26"
+}
