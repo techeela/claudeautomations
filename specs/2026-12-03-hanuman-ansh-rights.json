@@ -1,0 +1,15 @@
+{
+  "layout": "ranking",
+  "theme": "ink",
+  "topic": "hanuman-ansh-rights",
+  "kicker": "HINDI HEARTLAND  ·  TV + OTT RIGHTS  ·  2026",
+  "headline": ["A ₹2 crore film,", "a ₹63 crore TV + OTT deal"],
+  "unit": "Hanuman Ansh, ₹ crore  ·  theatres 7 Aug, Sony LIV 27 Nov",
+  "rows": [
+    {"label": "Worldwide gross", "value": "₹453.5 Cr", "bar": 1.0},
+    {"label": "India net box office", "value": "₹343.03 Cr", "bar": 0.756},
+    {"label": "Sony TV + OTT rights (reported)", "value": "₹63 Cr", "bar": 0.139, "accent": true},
+    {"label": "Budget (reported)", "value": "₹2 Cr", "bar": 0.0044}
+  ],
+  "source": "Sacnilk, Bollywood Hungama (12 Nov 2026), Indian Television"
+}
