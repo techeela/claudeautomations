@@ -1,0 +1,24 @@
+{
+  "topic": "msme-invoice-financing",
+  "layout": "split",
+  "theme": "ocean",
+  "kicker": "MSME CASH FLOW",
+  "tag": "MILESTONE:",
+  "headline": [
+    "One TReDS platform",
+    "crosses *₹4 lakh crore*"
+  ],
+  "left": {
+    "tag": "FY23",
+    "value": "₹23,100 cr",
+    "label": "M1xchange's yearly invoice financing throughput"
+  },
+  "right": {
+    "tag": "FY26",
+    "value": "₹1.24 lakh cr",
+    "label": "Same platform, three years later. H1 FY27 alone: ₹77,583 cr",
+    "accent": true
+  },
+  "delta": "5.4x in 3 years",
+  "source": "M1xchange via VARINDIA, Prittle Prattle News (1–2 Dec 2026)"
+}
