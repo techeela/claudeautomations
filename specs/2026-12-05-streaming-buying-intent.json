@@ -1,0 +1,40 @@
+{
+  "topic": "streaming-buying-intent",
+  "layout": "stats",
+  "theme": "ink",
+  "kicker": "INDIA STREAMING  ·  BUYING INTENT 2026",
+  "headline": [
+    "Apps up, channels down",
+    "in India's buying intent"
+  ],
+  "heroes": [
+    {
+      "value": "+118.55%",
+      "label": "Change in streaming services' share, Apr–Nov 2026 vs 2025",
+      "accent": true
+    },
+    {
+      "value": "−17.05%",
+      "label": "Change in TV channels' share over the same months",
+      "accent": false
+    }
+  ],
+  "tiles": [
+    {
+      "big": "+46.27%",
+      "line1": "Digital services",
+      "line2": "share change"
+    },
+    {
+      "big": "+10.86%",
+      "line1": "Low-ticket",
+      "line2": "categories"
+    },
+    {
+      "big": "−11.04%",
+      "line1": "High-ticket",
+      "line2": "categories"
+    }
+  ],
+  "source": "TRA Research via Social Samosa, 4 Dec 2026"
+}
