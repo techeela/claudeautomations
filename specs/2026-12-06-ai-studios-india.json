@@ -1,0 +1,15 @@
+{
+  "topic": "ai-studios-india",
+  "layout": "timeline",
+  "theme": "ink",
+  "kicker": "MEDIA + AI  ·  INDIA  ·  DEC 2026",
+  "headline": ["AI studios are moving", "faster than the rulebook"],
+  "events": [
+    {"when": "21 Oct 2026", "text": "MIB to TV channels: use AI as an assistive tool"},
+    {"when": "4 Nov 2026", "text": "MIB advisory to OTT and digital publishers flags synthetic media"},
+    {"when": "23 Nov 2026", "text": "EloElo launches Dolphin AI Film Studio at IFFI, micro-dramas first"},
+    {"when": "3 Dec 2026", "text": "EPIC AI Studios launches with 50 GenAI artists", "accent": true}
+  ],
+  "note": "Production goes AI-native. The rules still say assistive.",
+  "source": "IBW, indiantelevision.com, MediaNews4U (2026)"
+}
