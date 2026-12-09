@@ -1,0 +1,12 @@
+{
+  "topic": "kerala-screens-share",
+  "layout": "split",
+  "theme": "sunset",
+  "kicker": "DISTRIBUTION WAR",
+  "tag": "KERALA:",
+  "headline": ["Same film, two rate cards", "for *~450 single screens*"],
+  "left": {"tag": "Multiplexes", "value": "52.5/45/30", "label": "Distributor share (%) in weeks 1, 2 and 3, as cited by FEUOK"},
+  "right": {"tag": "Single screens", "value": "55/55/50", "label": "JioStar's reported ask (%) of Kerala single screens, weeks 1 to 3", "accent": true},
+  "delta": "+20 pts in week 3",
+  "source": "The Hindu, Movified, THR India · 8 Dec 2026"
+}
