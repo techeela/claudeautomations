@@ -1,0 +1,17 @@
+{
+  "topic": "language-split-release",
+  "layout": "stats",
+  "theme": "ink",
+  "kicker": "REGIONAL OTT  ·  4 DEC 2026",
+  "headline": ["One Bengali show,", "two apps, same day"],
+  "heroes": [
+    {"value": "1 + 3", "label": "Bengali on hoichoi + Hindi, Tamil, Telugu on Netflix", "accent": true},
+    {"value": "4 Dec", "label": "both versions premiered the same day"}
+  ],
+  "tiles": [
+    {"big": "7", "line1": "episodes", "line2": "one season"},
+    {"big": "2", "line1": "titles", "line2": "one per platform"},
+    {"big": "2024", "line1": "film it prequels", "line2": "The Frame Fatale"}
+  ],
+  "source": "Kerala TV, t2, Observer BD, Dec 2026"
+}
