@@ -1,0 +1,11 @@
+{
+  "layout": "quote",
+  "theme": "light",
+  "topic": "gst-rcm-einvoice",
+  "kicker": "GST E-INVOICING  ·  1 JAN 2027",
+  "headline": ["Reverse-charge bills", "now need an IRN too"],
+  "quote": "…complete the required system development and testing activities before January 1st, 2027.",
+  "by": "GSTN advisory to taxpayers and ERP providers, 17 Nov 2026",
+  "stat": {"value": "15 Dec", "label": "Voluntary IRNs for reverse-charge self-invoices open on live portals"},
+  "source": "GSTN advisory 17 Nov 2026 via Taxscan; Notif. 04/2026-CT"
+}
