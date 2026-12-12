@@ -1,0 +1,16 @@
+{
+  "layout": "ranking",
+  "theme": "ink",
+  "topic": "india-ctv-ad-forecast",
+  "kicker": "CONNECTED TV ADS  ·  INDIA",
+  "headline": ["EY lifts its 2028 CTV", "ad forecast in 9 months"],
+  "unit": "India CTV ad revenue, ₹ crore (EY estimates)",
+  "rows": [
+    {"label": "2028 forecast (Dec 2026)", "value": "17,538", "bar": 1.0, "accent": true},
+    {"label": "2028 forecast (Mar 2026)", "value": "16,400", "bar": 0.935},
+    {"label": "2026 estimate", "value": "11,979", "bar": 0.683},
+    {"label": "2025", "value": "9,900", "bar": 0.564},
+    {"label": "2024", "value": "6,972", "bar": 0.398}
+  ],
+  "source": "EY via exchange4media, 11 Dec 2026; FICCI-EY, Mar 2026"
+}
