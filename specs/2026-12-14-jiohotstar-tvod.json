@@ -1,0 +1,35 @@
+{
+  "topic": "jiohotstar-tvod",
+  "layout": "timeline",
+  "theme": "ink",
+  "kicker": "INDIA OTT  ·  PAY-PER-VIEW  ·  DEC 2026",
+  "headline": [
+    "JioHotstar's first rental",
+    "is a ₹1,900 cr+ epic"
+  ],
+  "events": [
+    {
+      "when": "22 Oct 2026",
+      "text": "JioHotstar, Prime Focus Studios sign pay-per-view deal"
+    },
+    {
+      "when": "5 Nov",
+      "text": "Ramayana: Part One opens in theatres in six languages"
+    },
+    {
+      "when": "11 Dec",
+      "text": "Day 36: ₹1,926.62 crore worldwide gross, per Sacnilk"
+    },
+    {
+      "when": "11 Dec",
+      "text": "JioHotstar confirms first TVoD title; price not yet out"
+    },
+    {
+      "when": "17 Dec",
+      "text": "Rental opens in 7 languages, including Bhojpuri",
+      "accent": true
+    }
+  ],
+  "note": "Six weeks from cinema to rental, outside the subscription",
+  "source": "BestMediaInfo, afaqs!, Sacnilk, MediaNews4U (Oct–Dec 2026)"
+}
