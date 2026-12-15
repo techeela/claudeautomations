@@ -1,0 +1,17 @@
+{
+  "topic": "hindi-news-anchors",
+  "layout": "stats",
+  "theme": "ink",
+  "kicker": "HINDI TV NEWS  ·  PRIME TIME 2026",
+  "headline": ["The 6.50 pm slot war", "is fought with anchors"],
+  "heroes": [
+    {"value": "4 anchors", "label": "moved between News18 India and Times Now Navbharat in 2026", "accent": true},
+    {"value": "6.50 pm", "label": "Aar Paar and Dhurandhar now air in the same weekday slot"}
+  ],
+  "tiles": [
+    {"big": "~10 yrs", "line1": "Amish Devgan on", "line2": "Aar Paar, left Sept"},
+    {"big": "12 Oct", "line1": "Rubika Liyaquat", "line2": "takes over Aar Paar"},
+    {"big": "10 Dec", "line1": "Vineet Malhotra", "line2": "goes independent"}
+  ],
+  "source": "BestMediaInfo, exchange4media, MediaInfoline (2026)"
+}
