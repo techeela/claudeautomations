@@ -1,0 +1,31 @@
+{
+  "layout": "timeline",
+  "theme": "ink",
+  "topic": "aha-ott-stack",
+  "kicker": "REGIONAL OTT  ·  BUILD VS BUY  ·  DEC 2026",
+  "headline": [
+    "aha hands its whole",
+    "OTT stack to a vendor"
+  ],
+  "events": [
+    {
+      "when": "Mar 2020",
+      "text": "aha launches; today 120+ originals and 1,800+ movies"
+    },
+    {
+      "when": "Apr 2026",
+      "text": "CEO Ravikant Sabnavis steps down after three years"
+    },
+    {
+      "when": "Oct 2026",
+      "text": "aha 3.0 app goes live with language-first playback"
+    },
+    {
+      "when": "Dec 2026",
+      "text": "Full stack moves to Yupp Video Services",
+      "accent": true
+    }
+  ],
+  "note": "Subscribers migrated; deal terms not disclosed",
+  "source": "aha/YVS release, MediaNews4U, e4m, indiantelevision 2026"
+}
