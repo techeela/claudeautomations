@@ -1,0 +1,11 @@
+{
+  "topic": "attendance-hours",
+  "layout": "split",
+  "theme": "light",
+  "kicker": "WORKPLACE RULES  ·  DEC 2026",
+  "headline": ["Infosys redefines what", "counts as a work day"],
+  "left": {"tag": "UNTIL DEC 2026", "value": "3.5 hrs", "label": "minimum in office a day"},
+  "right": {"tag": "FROM 1 JAN 2027", "value": "6 hrs", "label": "minimum in office a day", "accent": true},
+  "delta": "+2.5 hrs",
+  "source": "Reuters via Business Recorder, FPJ (16 Dec 2026)"
+}
