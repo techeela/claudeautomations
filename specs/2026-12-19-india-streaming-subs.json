@@ -1,0 +1,17 @@
+{
+  "layout": "stats",
+  "theme": "ink",
+  "topic": "india-streaming-subs",
+  "kicker": "STREAMING NUMBERS  ·  DEC 2026",
+  "headline": ["India added 100M streaming", "subscribers since 2021"],
+  "heroes": [
+    {"value": "100M", "label": "Streaming subscribers India added since end-2021, more than any market outside the US", "accent": true},
+    {"value": "2.5", "label": "Average subscriptions per streaming household globally, unchanged since 2023", "accent": false}
+  ],
+  "tiles": [
+    {"big": "78%", "line1": "of global sub growth", "line2": "came from ad tiers"},
+    {"big": "45%", "line1": "cheaper on average", "line2": "ad tiers vs ad-free"},
+    {"big": "41 GB", "line1": "India data per", "line2": "phone a month, 2026"}
+  ],
+  "source": "Ampere Analysis, 14 Dec 2026; Ericsson Mobility Report, Nov 2026"
+}
