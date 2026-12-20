@@ -1,0 +1,17 @@
+{
+  "topic": "ai-editorial-desk",
+  "layout": "quote",
+  "theme": "light",
+  "kicker": "AI IN INDIAN NEWSROOMS  ·  DEC 2026",
+  "headline": [
+    "Six AI agents.",
+    "None can press Publish."
+  ],
+  "quote": "Automation can take a newsroom's clerical work. It cannot take its responsibility.",
+  "by": "Naresh Nunna, senior journalist, on his AI desk for a Telugu paper",
+  "stat": {
+    "value": "750",
+    "label": "headlines and summaries a day fed to the desk"
+  },
+  "source": "exchange4media guest column, 14 Dec 2026"
+}
