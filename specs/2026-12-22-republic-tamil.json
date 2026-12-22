@@ -1,0 +1,35 @@
+{
+  "layout": "timeline",
+  "theme": "ink",
+  "topic": "republic-tamil",
+  "kicker": "INDIAN TV NEWS  ·  DEC 2026",
+  "headline": [
+    "Republic's sixth channel",
+    "heads to Tamil Nadu"
+  ],
+  "events": [
+    {
+      "when": "2017",
+      "text": "Republic TV launches in Mumbai"
+    },
+    {
+      "when": "6 Mar 2026",
+      "text": "MIB has BARC withhold news ratings"
+    },
+    {
+      "when": "2 Nov 2026",
+      "text": "Republic Business goes live as channel number five"
+    },
+    {
+      "when": "16 Dec 2026",
+      "text": "Republic Tamil announced in Chennai",
+      "accent": true
+    },
+    {
+      "when": "Early 2027",
+      "text": "Target on-air date; regulatory approvals applied for"
+    }
+  ],
+  "note": "Still no news ratings · about a dozen Tamil rivals",
+  "source": "Republic World, BestMediaInfo, indiantelevision.com (Dec 2026)"
+}
