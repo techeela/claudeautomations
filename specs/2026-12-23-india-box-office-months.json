@@ -1,0 +1,35 @@
+{
+  "topic": "india-box-office-months",
+  "layout": "ranking",
+  "theme": "light",
+  "kicker": "INDIAN CINEMA  ·  BOX OFFICE 2026",
+  "headline": [
+    "Record year, built on",
+    "a few event months"
+  ],
+  "unit": "Top 4 months of 2026, India gross (₹ crore)",
+  "rows": [
+    {
+      "label": "November (Ramayana)",
+      "value": "₹1,929 Cr",
+      "bar": 1.0,
+      "accent": true
+    },
+    {
+      "label": "August (Hanuman Ansh)",
+      "value": "₹1,768 Cr",
+      "bar": 0.917
+    },
+    {
+      "label": "March (Dhurandhar)",
+      "value": "₹1,690 Cr",
+      "bar": 0.876
+    },
+    {
+      "label": "July (Spider-Man, Odyssey)",
+      "value": "₹1,582 Cr",
+      "bar": 0.82
+    }
+  ],
+  "source": "Ormax Media India Box Office Reports, 2026"
+}
