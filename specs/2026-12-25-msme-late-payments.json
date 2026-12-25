@@ -1,0 +1,16 @@
+{
+  "layout": "ranking",
+  "theme": "light",
+  "topic": "msme-late-payments",
+  "kicker": "MSME PAYMENTS  ·  DEC 2026",
+  "headline": ["84,277 late-payment cases", "still pending on SAMADHAAN"],
+  "unit": "Pending cases by state, as on 15 Dec 2026",
+  "rows": [
+    {"label": "Uttar Pradesh", "value": "13,018", "bar": 1.0, "accent": true},
+    {"label": "Delhi", "value": "9,974", "bar": 0.766},
+    {"label": "Gujarat", "value": "9,678", "bar": 0.743},
+    {"label": "West Bengal", "value": "8,276", "bar": 0.636},
+    {"label": "Maharashtra", "value": "8,245", "bar": 0.633}
+  ],
+  "source": "MSME Ministry, Rajya Sabha reply via PIB, 21 Dec 2026"
+}
