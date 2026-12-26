@@ -1,0 +1,12 @@
+{
+  "layout": "split",
+  "theme": "ocean",
+  "topic": "ott-share-metrics",
+  "kicker": "OTT NUMBERS",
+  "tag": "SAME APP:",
+  "headline": ["JioHotstar's share", "depends on *who counts*"],
+  "left": {"tag": "JUSTWATCH · Q3 2026", "value": "18%", "label": "share of streaming-guide user interest in India"},
+  "right": {"tag": "MPA · 2025", "value": "58%", "label": "share of premium VOD viewing in India", "accent": true},
+  "delta": "3x gap",
+  "source": "JustWatch via MediaNews4U, Dec 2026; MPA, 2026"
+}
