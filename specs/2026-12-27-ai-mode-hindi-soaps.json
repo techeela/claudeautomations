@@ -1,0 +1,15 @@
+{
+  "topic": "ai-mode-hindi-soaps",
+  "layout": "timeline",
+  "theme": "ink",
+  "kicker": "MEDIA + AI  ·  HINDI TV  ·  2026",
+  "headline": ["Google's AI Mode is now", "a Hindi soap character"],
+  "events": [
+    {"when": "Aug 2026", "text": "Zee TV writes AI Mode into Ganga Mai Ki Betiyan", "accent": false},
+    {"when": "Sep 2026", "text": "JioStar adds it to Anupama and Yeh Rishta on Star Plus", "accent": false},
+    {"when": "Oct 2026", "text": "Google's own AI Mode film, written by Prasoon Joshi", "accent": false},
+    {"when": "23 Dec 2026", "text": "Dangal TV joins with Mann Sundar and Mann Atisundar", "accent": true}
+  ],
+  "note": "3 Hindi TV networks in about 4 months",
+  "source": "indiantelevision.com, afaqs!, MediaNews4U, 2026"
+}
