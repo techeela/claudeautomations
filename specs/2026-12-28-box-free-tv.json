@@ -1,0 +1,17 @@
+{
+  "topic": "box-free-tv",
+  "layout": "stats",
+  "theme": "ink",
+  "kicker": "INDIA CTV  ·  DEC 2026",
+  "headline": ["Live TV is losing the box", "Airtel goes app-only"],
+  "heroes": [
+    {"value": "25 lakh", "label": "Pay-DTH homes lost, Jul–Sep 2026 (TRAI)", "bar": 1.0, "accent": true},
+    {"value": "4.9 lakh", "label": "Lost the quarter before, Apr–Jun 2026", "bar": 0.196, "accent": false}
+  ],
+  "tiles": [
+    {"big": "22 Dec", "line1": "Airtel virtual IPTV", "line2": "starts in Chandigarh"},
+    {"big": "₹599", "line1": "Entry plan with", "line2": "broadband, per month"},
+    {"big": "4.27 lakh", "line1": "Airtel IPTV adds", "line2": "in Jul–Sep 2026"}
+  ],
+  "source": "TRAI via BestMediaInfo, indiantelevision.com (Dec 2026)"
+}
