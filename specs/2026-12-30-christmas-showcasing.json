@@ -1,0 +1,17 @@
+{
+  "topic": "christmas-showcasing",
+  "layout": "stats",
+  "theme": "light",
+  "kicker": "INDIA BOX OFFICE  ·  CHRISTMAS 2026",
+  "headline": ["Marvel lost shows to King.", "Its takings still rose 38%."],
+  "heroes": [
+    {"value": "18,332", "label": "Avengers: Doomsday shows listed for 23 Dec (Sacnilk)", "bar": 1.0, "accent": false},
+    {"value": "6,237", "label": "Its shows on Christmas Day, 25 Dec (Bollywood Hungama)", "bar": 0.34, "accent": true}
+  ],
+  "tiles": [
+    {"big": "+38%", "line1": "Avengers on 25 Dec:", "line2": "₹16.40 Cr vs ₹11.91 Cr"},
+    {"big": "₹92.27 Cr", "line1": "All-India collections", "line2": "on Christmas Day"},
+    {"big": "47.8%", "line1": "King's share of", "line2": "Christmas Day"}
+  ],
+  "source": "Sacnilk, Bollywood Hungama, Open, Dec 2026"
+}
