@@ -1,0 +1,15 @@
+{
+  "topic": "microdrama-retention",
+  "layout": "ranking",
+  "theme": "light",
+  "kicker": "MICRODRAMAS  ·  2026 YEAR-ENDER",
+  "headline": ["Installs are easy.", "Day 30 is the real test."],
+  "unit": "Users still active 30 days after install",
+  "rows": [
+    {"label": "JioHotstar", "value": "15%", "bar": 1.0, "accent": false},
+    {"label": "Amazon MX Player", "value": "13%", "bar": 0.867, "accent": false},
+    {"label": "Kuku TV (microdrama)", "value": "2%", "bar": 0.133, "accent": true},
+    {"label": "Story TV (microdrama)", "value": "1%", "bar": 0.067, "accent": true}
+  ],
+  "source": "Economic Times data via indiantelevision.com, 25 Dec 2026"
+}
