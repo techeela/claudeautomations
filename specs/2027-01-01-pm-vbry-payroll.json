@@ -1,0 +1,35 @@
+{
+  "topic": "pm-vbry-payroll",
+  "layout": "timeline",
+  "theme": "light",
+  "kicker": "SMB PAYROLL  ·  PM-VBRY",
+  "headline": [
+    "₹3,900 Cr for new hires.",
+    "The PF record decides."
+  ],
+  "events": [
+    {
+      "when": "1 Aug 2025",
+      "text": "PM-VBRY starts: up to ₹3,000 a month per extra hire"
+    },
+    {
+      "when": "19 Jun 2026",
+      "text": "Earlier payout round: about ₹2,400 crore"
+    },
+    {
+      "when": "17 Sep 2026",
+      "text": "EPF wage ceiling: ₹15,000 to ₹25,000 a month"
+    },
+    {
+      "when": "2 Jan 2027",
+      "text": "₹3,900 crore to 16 lakh+ first-timers, 1 lakh+ employers",
+      "accent": true
+    },
+    {
+      "when": "31 Jul 2027",
+      "text": "Last date for new jobs to count"
+    }
+  ],
+  "note": "Under 50 staff: add 2+ hires, keep them 6+ months",
+  "source": "PIB, PMO India, The Tribune, CAclubindia · 2025–2026"
+}
