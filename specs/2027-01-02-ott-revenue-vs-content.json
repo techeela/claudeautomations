@@ -1,0 +1,22 @@
+{
+  "topic": "ott-revenue-vs-content",
+  "layout": "split",
+  "theme": "ink",
+  "kicker": "INDIA OTT MONEY  ·  2025",
+  "headline": [
+    "Subscribers paid more.",
+    "Platforms spent less."
+  ],
+  "left": {
+    "tag": "Subscription revenue",
+    "value": "+60%",
+    "label": "digital, to ₹16,300 Cr"
+  },
+  "right": {
+    "tag": "OTT content spend",
+    "value": "−18%",
+    "label": "down from 2024",
+    "accent": true
+  },
+  "source": "FICCI-EY M&E Report 2026; EY, BestMediaInfo, exchange4media"
+}
